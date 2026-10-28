@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local Demo Credentials
+*demo-expert-credentials*
+*demo-credentials*
+
+# Local Audit Reports & Working Notes
+ADVISORY_*.md
+*AUDIT*.md
