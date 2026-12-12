@@ -52,7 +52,7 @@ const frontendEnvOrigin = process.env.FRONTEND_URL
   : [];
 
 // Default deployment origin fallback (override via ALLOWED_ORIGINS in production)
-const deploymentOrigins = ['https://advisory-frontend-eyrc.onrender.com'];
+const deploymentOrigins = ['https://advisory-chi.vercel.app'];
 
 const allowedOrigins = Array.from(
   new Set([...localDevOrigins, ...envOrigins, ...frontendEnvOrigin, ...deploymentOrigins])

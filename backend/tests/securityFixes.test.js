@@ -755,7 +755,7 @@ describe('Security Fixes Automated Test Suite (Phase 3)', function () {
     });
 
     it('should return correct CORS headers for allowed origins', async function () {
-      const allowedOrigin = 'https://advisory-frontend-eyrc.onrender.com';
+      const allowedOrigin = 'https://advisory-chi.vercel.app';
       const res = await request(app)
         .get('/api/v1/health')
         .set('Origin', allowedOrigin);

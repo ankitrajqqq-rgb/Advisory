@@ -4,7 +4,7 @@ An expert consultation and booking platform built with the MERN stack. Clients c
 
 ## Live Link
 
-- **Frontend:** [https://advisory-frontend-eyrc.onrender.com](https://advisory-frontend-eyrc.onrender.com)
+- **Frontend:** [https://advisory-chi.vercel.app/](https://advisory-chi.vercel.app/)
 - **Repository:** [https://github.com/ankitrajqqq-rgb/Advisory](https://github.com/ankitrajqqq-rgb/Advisory)
 
 ## Screenshot
